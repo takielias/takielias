@@ -19,16 +19,14 @@
 ### Recent Update
 
 <!--RECENT_ACTIVITY:start-->
-1. ✌️ Released [2.2.0](https://github.com/takielias/ddev-oci8/releases/tag/2.2.0) in [takielias/ddev-oci8](https://github.com/takielias/ddev-oci8)<br>
-2. ✔️ Closed issue [#7](https://github.com/takielias/ddev-oci8/issues/7) in [takielias/ddev-oci8](https://github.com/takielias/ddev-oci8)<br>
-3. 👍 Approved [#8](https://github.com/takielias/ddev-oci8/pull/8#pullrequestreview-5885077340) in [takielias/ddev-oci8](https://github.com/takielias/ddev-oci8)<br>
-4. 💬 Commented on [#8](https://github.com/takielias/ddev-oci8/pull/8#issuecomment-6828601357) in [takielias/ddev-oci8](https://github.com/takielias/ddev-oci8)<br>
-5. 💬 Commented on [#8](https://github.com/takielias/ddev-oci8/pull/8#issuecomment-6801644267) in [takielias/ddev-oci8](https://github.com/takielias/ddev-oci8)<br>
-6. 💪 Opened PR [#16](undefined) in [QuietClaude/cli](https://github.com/QuietClaude/cli)<br>
-7. 💪 Opened PR [#15](undefined) in [QuietClaude/cli](https://github.com/QuietClaude/cli)<br>
-8. 💪 Opened PR [#14](undefined) in [QuietClaude/cli](https://github.com/QuietClaude/cli)<br>
-9. 💪 Opened PR [#13](undefined) in [QuietClaude/cli](https://github.com/QuietClaude/cli)<br>
-10. 💪 Opened PR [#12](undefined) in [QuietClaude/cli](https://github.com/QuietClaude/cli)<br>
+1. ✌️ Released [1.1.0](https://github.com/takielias/ddev-coolify/releases/tag/1.1.0) in [takielias/ddev-coolify](https://github.com/takielias/ddev-coolify)<br>
+2. 💪 Opened PR [#4](undefined) in [takielias/ddev-coolify](https://github.com/takielias/ddev-coolify)<br>
+3. 💪 Opened PR [#3](undefined) in [takielias/ddev-coolify](https://github.com/takielias/ddev-coolify)<br>
+4. ✌️ Released [2.2.0](https://github.com/takielias/ddev-oci8/releases/tag/2.2.0) in [takielias/ddev-oci8](https://github.com/takielias/ddev-oci8)<br>
+5. ✔️ Closed issue [#7](https://github.com/takielias/ddev-oci8/issues/7) in [takielias/ddev-oci8](https://github.com/takielias/ddev-oci8)<br>
+6. 👍 Approved [#8](https://github.com/takielias/ddev-oci8/pull/8#pullrequestreview-5885077340) in [takielias/ddev-oci8](https://github.com/takielias/ddev-oci8)<br>
+7. 💬 Commented on [#8](https://github.com/takielias/ddev-oci8/pull/8#issuecomment-6828601357) in [takielias/ddev-oci8](https://github.com/takielias/ddev-oci8)<br>
+8. 💬 Commented on [#8](https://github.com/takielias/ddev-oci8/pull/8#issuecomment-6801644267) in [takielias/ddev-oci8](https://github.com/takielias/ddev-oci8)<br>
 <!--RECENT_ACTIVITY:end-->
 
 # My Precious PHP Library
