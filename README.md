@@ -19,14 +19,16 @@
 ### Recent Update
 
 <!--RECENT_ACTIVITY:start-->
-1. ✌️ Released [1.1.0](https://github.com/takielias/ddev-coolify/releases/tag/1.1.0) in [takielias/ddev-coolify](https://github.com/takielias/ddev-coolify)<br>
-2. 💪 Opened PR [#4](undefined) in [takielias/ddev-coolify](https://github.com/takielias/ddev-coolify)<br>
-3. 💪 Opened PR [#3](undefined) in [takielias/ddev-coolify](https://github.com/takielias/ddev-coolify)<br>
-4. ✌️ Released [2.2.0](https://github.com/takielias/ddev-oci8/releases/tag/2.2.0) in [takielias/ddev-oci8](https://github.com/takielias/ddev-oci8)<br>
-5. ✔️ Closed issue [#7](https://github.com/takielias/ddev-oci8/issues/7) in [takielias/ddev-oci8](https://github.com/takielias/ddev-oci8)<br>
-6. 👍 Approved [#8](https://github.com/takielias/ddev-oci8/pull/8#pullrequestreview-5885077340) in [takielias/ddev-oci8](https://github.com/takielias/ddev-oci8)<br>
-7. 💬 Commented on [#8](https://github.com/takielias/ddev-oci8/pull/8#issuecomment-6828601357) in [takielias/ddev-oci8](https://github.com/takielias/ddev-oci8)<br>
-8. 💬 Commented on [#8](https://github.com/takielias/ddev-oci8/pull/8#issuecomment-6801644267) in [takielias/ddev-oci8](https://github.com/takielias/ddev-oci8)<br>
+1. 💪 Opened PR [#18](undefined) in [QuietClaude/cli](https://github.com/QuietClaude/cli)<br>
+2. 💪 Opened PR [#17](undefined) in [QuietClaude/cli](https://github.com/QuietClaude/cli)<br>
+3. 💪 Opened PR [#5](undefined) in [takielias/php-rnet](https://github.com/takielias/php-rnet)<br>
+4. 💬 Commented on [#1](https://github.com/takielias/php-rnet/issues/1#issuecomment-7215855215) in [takielias/php-rnet](https://github.com/takielias/php-rnet)<br>
+5. 💪 Opened PR [#4](undefined) in [takielias/php-rnet](https://github.com/takielias/php-rnet)<br>
+6. 💬 Commented on [#3](https://github.com/takielias/php-rnet/issues/3#issuecomment-7214597347) in [takielias/php-rnet](https://github.com/takielias/php-rnet)<br>
+7. 💪 Opened PR [#62621](undefined) in [laravel/framework](https://github.com/laravel/framework)<br>
+8. ✌️ Released [1.1.0](https://github.com/takielias/ddev-coolify/releases/tag/1.1.0) in [takielias/ddev-coolify](https://github.com/takielias/ddev-coolify)<br>
+9. 💪 Opened PR [#4](undefined) in [takielias/ddev-coolify](https://github.com/takielias/ddev-coolify)<br>
+10. 💪 Opened PR [#3](undefined) in [takielias/ddev-coolify](https://github.com/takielias/ddev-coolify)<br>
 <!--RECENT_ACTIVITY:end-->
 
 # My Precious PHP Library
